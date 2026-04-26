@@ -1,0 +1,151 @@
+:root {
+    --cor-primaria: #2F6EB5;
+    --cor-fundo: #F5F5F5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: Arial, sans-serif;
+    transition: background 0.3s;
+}
+
+body.dark {
+    --cor-fundo: #222;
+    background-color: #222;
+    color: white;
+}
+
+body.dark .cabecalho {
+    background: #2b2b2b;
+    color: #ffffff;
+}
+
+body.dark .card {
+    background: #2a2a2a;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.45);
+}
+
+body.dark .card.ativo {
+    background: #394a63;
+    border-color: var(--cor-primaria);
+}
+
+body.dark nav a {
+    color: #9ec7ff;
+}
+
+body.dark #avatar {
+    border-color: #6fa8ff;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+}
+
+#avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--cor-primaria);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
+
+nav a:hover {
+    color: #1a4a80;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card.ativo {
+    border: 2px solid var(--cor-primaria);
+    background: #eef5ff;
+}
+
+.nivel {
+    display: inline-block;
+    padding: 5px 10px;
+    background: var(--cor-primaria);
+    color: white;
+    border-radius: 5px;
+    font-size: 0.8em;
+}
+
+#contato {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    outline: 2px solid var(--cor-primaria);
+}
+
+input:valid {
+    border-color: green;
+}
+
+input:invalid {
+    border-color: red;
+}
+
+button[type='submit'] {
+    background: var(--cor-primaria);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    opacity: 0.9;
+}
